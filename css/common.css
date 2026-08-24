@@ -1,0 +1,104 @@
+/* Global styles */
+
+body {
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.02em;
+  color: var(--text-base);
+  background: var(--surface-secondary);
+}
+
+ol,
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Base styles */
+.section {
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.accent {
+  color: var(--action-primary);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.11;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.logo-icon {
+}
+
+/* Socials */
+
+.social {
+}
+.social-item {
+}
+.social-link {
+}
+.social-icon {
+}
+
+/* Button */
+
+.btn {
+  background-color: transparent;
+  border: none;
+  font-weight: 600;
+}
+.btn-filled {
+  color: var(--surface-main);
+  background: var(--action-primary);
+}
+
+.btn-filled:hover,
+.btn-filled:focus {
+  background: var(--action-hover);
+  color: var(--action-primary);
+}
+.btn-outlined {
+}
+.primary {
+  color: var(--surface-main);
+}
+
+.primary:hover,
+.primary:focus {
+  color: var(--action-primary);
+}
+.secondary {
+  color: var(--text-base);
+}
+
+.secondary:hover,
+.secondary:focus {
+  color: var(--surface-main);
+  background: var(--action-primary);
+}

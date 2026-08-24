@@ -1,0 +1,30 @@
+.products {
+}
+
+.products-title {
+}
+
+.products-list {
+  background-color: var(--surface-main);
+}
+.products-item {
+}
+.products-pic {
+}
+.products-name {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33;
+  text-align: center;
+  text-transform: uppercase;
+}
+.products-type {
+  font-size: 12px;
+  line-height: 1.17;
+  text-align: center;
+  color: var(--text-muted);
+}
+.products-price {
+  font-weight: 600;
+  background-color: var(--surface-secondary);
+}

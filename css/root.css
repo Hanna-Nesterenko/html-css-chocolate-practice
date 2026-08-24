@@ -1,0 +1,54 @@
+:root {
+  /* --- Шрифти --- */
+  --font-family: 'Montserrat', sans-serif;
+  --second-family: 'Roboto', sans-serif;
+
+  /* --- Базові HEX кольори з вашого першого списку --- */
+  --text-base: #111;
+  --text-secondary: #404040;
+  --text-muted: rgba(17, 17, 17, 0.7);
+  --text-contrast-muted: rgba(255, 255, 255, 0.7);
+  --surface-main: #fff;
+  --surface-secondary: #fafafa;
+  --surface-contrast: #1e1823;
+  --surface-accent-light: #fcf1e0;
+  --surface-overlay-light: rgba(17, 17, 17, 0.1);
+  --surface-glass-effect: rgba(255, 255, 255, 0.1);
+  --action-primary: #fd9222;
+  --action-hover: rgba(253, 146, 34, 0.1);
+  --status-error: #e74a3b;
+  --element-decoration: #4c4c4c;
+  --element-disabled: rgba(17, 17, 17, 0.4);
+  --border-light: #eceded;
+
+  /* --- Розміри тексту --- */
+  --desktop-headline-1: 28px;
+  --desktop-headline-2: 24px;
+  --desktop-subtitle: 18px;
+  --desktop-subtitle-upper: 18px;
+  --desktop-body: 14px;
+  --desktop-body-medium: 14px;
+  --desktop-body-semi-bold: 14px;
+  --desktop-button-text: 14px;
+  --desktop-small-text: 12px;
+  --desktop-input-text: 18px;
+  --desktop-logo: 18px;
+  --desktop-logo-italic: 18px;
+
+  --mobile-headline-1: 20px;
+  --mobile-headline-2: 20px;
+  --mobile-subtitle: 18px;
+  --mobile-subtitle-upper: 18px;
+  --mobile-body: 14px;
+  --mobile-body-medium: 14px;
+  --mobile-body-semi-bold: 14px;
+  --mobile-button-text: 14px;
+  --mobile-small-text: 12px;
+  --mobile-input-text: 14px;
+  --mobile-logo: 14px;
+  --mobile-logo-italic: 14px;
+
+  /* --- Тіні (Те, що нам було дуже потрібно з плагіна) --- */
+  --reviews-shadow: 0px 4px 10px rgba(17, 17, 17, 0.1);
+  --bestsellers-shadow: 0px 4px 10px rgba(30, 24, 35, 0.2);
+}
