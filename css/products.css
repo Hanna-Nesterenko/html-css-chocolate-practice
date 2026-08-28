@@ -5,13 +5,23 @@
 }
 
 .products-list {
-  background-color: var(--surface-main);
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 18px;
+  row-gap: 24px;
 }
 .products-item {
+  background-color: var(--surface-main);
+  width: calc((100% - 18px * 3) / 4);
+  border: 1px solid var(--surface-overlay-light);
+  border-radius: 16px;
+  padding: 32px 20px;
 }
 .products-pic {
+  margin-bottom: 8px;
 }
 .products-name {
+  margin-bottom: 2px;
   font-weight: 600;
   font-size: 18px;
   line-height: 1.33;
@@ -19,6 +29,7 @@
   text-transform: uppercase;
 }
 .products-type {
+  margin-bottom: 18px;
   font-size: 12px;
   line-height: 1.17;
   text-align: center;
@@ -27,4 +38,9 @@
 .products-price {
   font-weight: 600;
   background-color: var(--surface-secondary);
+  border: 1px solid var(--surface-overlay-light);
+  border-radius: 100px;
+  padding: 8px 20px;
+  width: fit-content;
+  margin: 0 auto;
 }

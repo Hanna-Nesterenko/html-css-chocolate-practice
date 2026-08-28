@@ -1,14 +1,38 @@
 .ingredients {
+  padding-top: 120px;
 }
 
 .ingredients-title {
 }
 
 .ingredients-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
 }
 .ingredients-item {
+  width: calc((100% - 32px * 3) / 4);
+  border-radius: 15px;
+  padding: 28px 24px;
 }
+
+.ingredients-item:nth-child(2n) {
+  border: 1px solid var(--action-primary);
+  background-color: var(--surface-main);
+}
+
+.ingredients-item:nth-child(4n + 1) {
+  background-color: var(--action-primary);
+  color: var(--surface-main);
+}
+
+.ingredients-item:nth-child(4n + 3) {
+  background-color: var(--surface-contrast);
+  color: var(--surface-main);
+}
+
 .ingredients-ill {
+  margin-bottom: 36px;
 }
 .ingredients-caption {
   font-weight: 600;

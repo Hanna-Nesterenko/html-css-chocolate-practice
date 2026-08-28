@@ -1,14 +1,23 @@
 .footer {
+  padding: 50px 0px;
   background-color: var(--surface-contrast);
 }
 .footer-slogan {
+  max-width: 300px;
   font-weight: 500;
   font-size: 28px;
   line-height: 1.21;
   letter-spacing: -0.03em;
   color: var(--surface-main);
 }
+
+.footer-wrapper {
+  margin-left: auto;
+  margin-right: 90px;
+}
+
 .footer-caption {
+  margin-bottom: 14px;
   font-weight: 600;
   color: var(--surface-main);
 }
@@ -17,7 +26,8 @@
 }
 .contacts-list {
 }
-.contacts-item {
+.contacts-item:not(:last-child) {
+  margin-bottom: 4px;
 }
 .contacts-link {
   color: var(--surface-main);
@@ -29,10 +39,16 @@
 }
 
 .footer-menu {
+  display: flex;
+  align-items: center;
+
+  gap: 24px;
 }
 .footer-menu-item {
 }
 .footer-menu-link {
+  display: block;
+  padding: 11px 0px;
   font-weight: 500;
   color: var(--surface-main);
 }
@@ -40,4 +56,15 @@
 .footer-menu-link:hover,
 .footer-menu-link:focus {
   color: var(--action-primary);
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--surface-glass-effect);
+}
+
+.footer-bottom {
+  padding-top: 24px;
 }
