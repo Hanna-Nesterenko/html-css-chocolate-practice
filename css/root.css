@@ -48,7 +48,13 @@
   --mobile-logo: 14px;
   --mobile-logo-italic: 14px;
 
-  /* --- Тіні (Те, що нам було дуже потрібно з плагіна) --- */
+  /* Тіні */
   --reviews-shadow: 0px 4px 10px rgba(17, 17, 17, 0.1);
   --bestsellers-shadow: 0px 4px 10px rgba(30, 24, 35, 0.2);
+  --hero-shadow: linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8));
+  --overlay: linear-gradient(
+    165deg,
+    rgba(253, 253, 255, 0.1) 1.87%,
+    rgba(8, 2, 21, 0) 110.93%
+  );
 }

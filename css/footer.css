@@ -31,6 +31,9 @@
 }
 .contacts-link {
   color: var(--surface-main);
+
+  transition: 300ms ease-out;
+  transition-property: color;
 }
 
 .contacts-link:hover,
@@ -51,6 +54,9 @@
   padding: 11px 0px;
   font-weight: 500;
   color: var(--surface-main);
+
+  transition: 300ms ease-out;
+  transition-property: color;
 }
 
 .footer-menu-link:hover,

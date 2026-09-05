@@ -6,6 +6,10 @@
   background-color: var(--element-disabled);
   border-radius: 30px;
   padding: 380px 40px 40px;
+  background-image: var(--hero-shadow), url('../images/hero/hero.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 .hero-title {
   max-width: 484px;
@@ -30,6 +34,9 @@
   font-weight: 500;
   color: var(--surface-main);
   margin-left: auto;
+
+  transition: 300ms ease-out;
+  transition-property: color;
 }
 
 .hero-link:hover,
@@ -45,10 +52,23 @@
   width: 38px;
   height: 38px;
   background-color: var(--surface-main);
+
+  transition: 300ms ease-out;
+  transition-property: background-color;
 }
 
-.hero-link:hover > .hero-link-circle {
+.hero-link:hover > .hero-link-circle,
+.hero-link:focus > .hero-link-circle {
   background-color: var(--action-primary);
 }
 .hero-link-icon {
+  color: var(--action-primary);
+
+  transition: 300ms ease-out;
+  transition-property: color;
+}
+
+.hero-link:hover .hero-link-icon,
+.hero-link:focus .hero-link-icon {
+  color: var(--surface-main);
 }

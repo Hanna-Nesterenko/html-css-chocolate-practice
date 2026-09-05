@@ -81,8 +81,8 @@ address {
   padding: 0 16px;
   margin: 0 auto;
 
-  outline: 2px solid red;
-  outline-offset: -2px;
+  /* outline: 2px solid red;
+  outline-offset: -2px; */
 }
 
 .logo {
@@ -117,17 +117,33 @@ address {
   justify-content: center;
   border: 1px solid var(--surface-overlay-light);
   border-radius: 10px;
+
+  transition: 300ms ease-out;
+  transition-property: border-color;
 }
 
 .social-light .social-link {
-  background-color: var(--surface-main);
+  border-color: var(--surface-glass-effect);
+}
+
+.social-light .social-icon {
+  color: var(--surface-main);
 }
 
 .social-link:hover,
 .social-link:focus {
-  border: 1px solid var(--action-hover);
+  border-color: var(--action-hover);
 }
 .social-icon {
+  color: #111111;
+
+  transition: 300ms ease-out;
+  transition-property: color;
+}
+
+.social-link:hover .social-icon,
+.social-link:focus .social-icon {
+  color: #fd9222;
 }
 
 /* Button */
@@ -138,15 +154,18 @@ address {
   border: 1px solid transparent;
   border-radius: 100px;
   font-weight: 600;
+
+  transition: 300ms ease-out;
+  transition-property: background-color, color, border-color;
 }
 .btn-filled {
   color: var(--surface-main);
-  background: var(--action-primary);
+  background-color: var(--action-primary);
 }
 
 .btn-filled:hover,
 .btn-filled:focus {
-  background: var(--action-hover);
+  background-color: var(--action-hover);
   color: var(--action-primary);
 }
 .btn-outlined {

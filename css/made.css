@@ -37,3 +37,20 @@
 .made-item:not(:last-child) {
   margin-bottom: 24px;
 }
+
+.made-item {
+  display: flex;
+  gap: 8px;
+}
+
+.made-item::before {
+  content: '';
+  flex-shrink: 0;
+  display: block;
+  margin-top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--element-decoration);
+  border: 1px solid var(--border-light);
+}
